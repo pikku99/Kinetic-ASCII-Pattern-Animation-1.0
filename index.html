@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>盛岡市 — Gothic Dreamscape Canvas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@900&text=%E7%9B%9B%E5%B2%A1%E5%B8%82&display=block">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="stage"><div id="fit">
+<img id="photo" alt="Lokasi: taman dengan pohon willow dan perbukitan" src="assets/img/foto.jpg">
+<canvas id="cv" width="360" height="560" aria-label="Kanvas ASCII kinetik tipografi 盛岡市"></canvas>
+<canvas id="fx" width="480" height="700" aria-hidden="true"></canvas>
+</div></div>
+<div id="panel" hidden>
+<div class="row"><b id="lab"></b><span id="tm" style="margin-left:auto"></span></div><div id="bar"><i></i></div>
+<label>Putar X<input id="sx" type="range" min="-60" max="60" value="0"></label>
+<label>Putar Y<input id="sy" type="range" min="-75" max="75" value="0"></label>
+<label>Putar Z<input id="sz" type="range" min="-45" max="45" value="0"></label>
+<label>Volume<input id="vo" type="range" min="0" max="1" step=".05" value=".6"></label>
+<div class="row"><button id="pp">Jeda</button><button id="rs">Reset 3D</button><button id="io">Teks masuk</button><label style="display:flex;gap:6px;margin-left:auto"><input id="au" type="checkbox">Otomatis</label><label style="display:flex;gap:6px"><input id="lt" type="checkbox">Mode hemat</label></div>
+</div>
+<div id="dock"><span id="hint">Sentuh sekali untuk memulai suara · geser untuk memutar</span><button id="snd" aria-pressed="true" aria-label="Matikan suara">♪</button><button id="dot" aria-label="Buka kontrol" aria-expanded="false"><i></i></button></div>
+<script src="js/core.js"></script>
+<script src="js/input.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/main.js"></script></body></html>
